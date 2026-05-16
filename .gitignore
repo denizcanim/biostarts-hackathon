@@ -1,0 +1,18 @@
+# Claude Code local settings (contains machine-specific paths)
+.claude/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Streamlit
+.streamlit/
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
